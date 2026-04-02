@@ -1,0 +1,47 @@
+# Node dependencies
+node_modules/
+
+# Build outputs
+build/
+/dist/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# React Native
+.expo/
+
+# Ignore backend and frontend node_modules if nested
+Backend/node_modules/
+Storemodule/node_modules/
+usermodule/node_modules/
+
+# Ignore local environment and secret files
+Backend/.env
+Storemodule/.env
+usermodule/.env
+
+# Ignore generated certs
+*.pem
+*.key
+
+# Ignore npm package lock files if you prefer not to commit
+# package-lock.json
+# yarn.lock
