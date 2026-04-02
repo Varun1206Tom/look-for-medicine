@@ -1,0 +1,1 @@
+export const storeModuleApiBaseUrl = 'http://localhost:5001/storemodule/'
