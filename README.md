@@ -107,12 +107,12 @@ Look-For-Medicine/
 
 This project includes secure authentication mechanisms such as:
 
-- JWT token-based authentication
-- Email OTP verification during signup/login
-- Protected routes for authenticated users
-- Separate access flows for:
-  - Customers
-  - Store Owners
+- JWT token-based authentication.
+- Email OTP verification during signup/login.
+- Protected routes for authenticated users.
+- Separate access flows for:.
+  - Customers.
+  - Store Owners.
 
 ---
 
@@ -125,23 +125,23 @@ The platform uses **Razorpay** to enable secure online payment processing during
 ## 📦 Core Functional Modules
 
 ### Backend
-- User Authentication
-- Store Authentication
-- OTP Verification
-- Medicine Management
-- Order Management
-- Payment Integration
+- User Authentication.
+- Store Authentication.
+- OTP Verification.
+- Medicine Management.
+- Order Management.
+- Payment Integration.
 
 ### Store Dashboard
-- Medicine CRUD operations
-- Order management
-- Store profile management
+- Medicine CRUD operations.
+- Order management.
+- Store profile management.
 
 ### User Application
-- Medicine browsing
-- Cart and checkout
-- Order history
-- Order tracking
+- Medicine browsing.
+- Cart and checkout.
+- Order history.
+- Order tracking.
 
 ---
 
