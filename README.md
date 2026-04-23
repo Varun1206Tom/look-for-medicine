@@ -35,58 +35,58 @@ It supports complete end-to-end flows including **authentication**, **medicine m
 
 ## 👤 User Module Features
 
-- User registration and login
-- OTP-based email verification
-- Browse and search medicines
-- Add medicines to cart
-- Place medicine orders
-- Make payments using Razorpay
-- View order history
-- Track placed orders
+- User registration and login.
+- OTP-based email verification.
+- Browse and search medicines.
+- Add medicines to cart.
+- Place medicine orders.
+- Make payments using Razorpay.
+- View order history.
+- Track placed orders.
 
 ---
 
 ## 🏪 Store Owner Module Features
 
-- Store/pharmacy registration and login
-- OTP-based email verification
-- Manage store profile
-- Add new medicines
-- Edit medicine details
-- Delete medicine listings
-- Manage medicine inventory
-- View and process customer orders
+- Store/pharmacy registration and login.
+- OTP-based email verification.
+- Manage store profile.
+- Add new medicines.
+- Edit medicine details.
+- Delete medicine listings.
+- Manage medicine inventory.
+- View and process customer orders.
 
 ---
 
 ## ⚙️ Backend Features
 
-- RESTful API architecture
-- JWT authentication and authorization
-- Role-based route protection
-- Email OTP verification system
-- MongoDB database integration
-- Razorpay payment gateway integration
-- Medicine and order management APIs
+- RESTful API architecture.
+- JWT authentication and authorization.
+- Role-based route protection.
+- Email OTP verification system.
+- MongoDB database integration.
+- Razorpay payment gateway integration.
+- Medicine and order management APIs.
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-- React.js
-- React Router
-- Axios
-- Bootstrap / CSS
+- React.js.
+- React Router.
+- Axios.
+- Bootstrap / CSS.
 
 ### Backend
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- JWT
-- Nodemailer
-- Razorpay
+- Node.js.
+- Express.js.
+- MongoDB.
+- Mongoose.
+- JWT.
+- Nodemailer.
+- Razorpay.
 
 ---
 
