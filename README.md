@@ -77,7 +77,7 @@ It supports complete end-to-end flows including **authentication**, **medicine m
 - React.js.
 - React Router.
 - Axios.
-- Bootstrap / CSS.
+- Bootstrap / HTML / CSS.
 
 ### Backend
 - Node.js.
@@ -280,6 +280,7 @@ This project can be extended into a larger **e-pharmacy or healthcare marketplac
 - Notification system
 - AI-based medicine recommendations
 - Nearby pharmacy locator
+- Socket Implementation For Real Time Updates
 
 ---
 
